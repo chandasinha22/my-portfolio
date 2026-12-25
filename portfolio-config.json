@@ -1,130 +1,317 @@
 {
-  "personal": {
-    "name": "Chanda Sinha",
-    "age": 22,
-    "location": "Chandigarh, India",
-    "title": "Software Developer | Python Backend | AI Output Evaluation",
-    "email": "chandasinha2026@gmail.com",
-    "phone": "+91 9142605431",
-    "handle": "@chandasinha22",
-    "bio": "Hey 👋\nI'm Chanda, a software developer with 1 year of hands-on experience building and deploying backend systems using Python, TypeScript, and SQL/NoSQL databases. I built a multi-role platform serving 8,000+ active users, designed a layered backend for my own SaaS project, and created a Python framework to evaluate AI-generated responses on relevance, accuracy, completeness, and instruction-following. I enjoy working independently and remotely on research-driven tasks.",
-    "avatar": "/profile.png",
-    "fallbackAvatar": "/profile.png"
-  },
-  "education": {
-    "current": {
-      "degree": "Bachelor of Engineering in Biotechnology",
-      "institution": "University Institute of Engineering and Technology (UIET), Panjab University",
-      "duration": "2022-2026",
-      "graduationDate": "2026"
-    },
-    "achievements": [
-      "Google Cloud Facilitator: trained 100+ students in BigQuery, SQL, and Cloud Analytics",
-      "Branch Coordinator, UIET Placement Cell: coordinated placement drives and recruiter communication"
-    ]
-  },
-  "experience": [
-    {
-      "company": "Asan Innovators",
-      "position": "Data Analyst",
-      "type": "Internship",
-      "duration": "June 2025 - June 2026",
-      "description": "Built and deployed AsanDev Nest, a multi-role SaaS-style platform (Admin, Student, Developer dashboards) serving 8,000+ active users. Integrated REST APIs with frontend dashboards, reducing manual workflows by 60%. Supported 120+ onboarded developers through a Developer Dashboard and an Admin Panel. Reviewed, cleaned, and validated data from multiple sources and documented discrepancies in clear written reports.",
-      "technologies": ["Python", "REST APIs", "Data Validation", "Dashboards", "SQL"]
-    }
-  ],
-  "skills": {
-    "programming": ["Python", "TypeScript", "JavaScript", "SQL"],
-    "ml_ai": ["Pandas", "Scikit-learn", "AI Response Evaluation", "Data Validation", "Jupyter"],
-    "web_development": ["Flask", "Next.js API Routes", "REST APIs", "Authentication & Authorization", "Zod"],
-    "databases": ["PostgreSQL", "MySQL", "MongoDB", "Prisma ORM"],
-    "devops_cloud": ["Git", "Google Cloud (BigQuery)"],
-    "soft_skills": ["Technical Documentation", "Independent Remote Work", "Communication", "Coordination"]
-  },
-  "projects": [
-    {
-      "title": "AI Model Performance Evaluation & Response Analysis",
-      "category": "AI Evaluation",
-      "description": "Designed a Python framework to assess AI-generated responses on four criteria: relevance, accuracy, completeness, and instruction-following. Applied structured, criteria-based review to compare response quality and document findings.",
-      "techStack": ["Python", "Pandas", "Scikit-learn"],
-      "date": "2026",
-      "status": "Completed",
-      "featured": true
-    },
-    {
-      "title": "Playlix - Scalable SaaS Learning Platform",
-      "category": "Full Stack / SaaS",
-      "description": "Turns YouTube playlists into structured, trackable courses with separate data models for shared content and per-user progress. Backend built with Next.js API routes, Prisma, and PostgreSQL using repository and service-layer architecture, with event-driven workflows for video completion, learning streaks, and analytics.",
-      "techStack": ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod"],
-      "date": "2026",
-      "status": "Ongoing",
-      "featured": true,
-      "achievements": ["Authentication, authorization, input validation, soft deletes, and audit trail"]
-    },
-    {
-      "title": "AsanDev Nest",
-      "category": "Web Platform",
-      "description": "Multi-role SaaS-style platform with Admin, Student, and Developer dashboards serving 8,000+ active users. Supported 120+ onboarded developers and reduced manual workflows by 60% through REST API integration.",
-      "techStack": ["REST APIs", "Dashboards", "Authentication", "SQL"],
-      "date": "2025-2026",
-      "status": "Completed",
-      "featured": true,
-      "metrics": ["8,000+ Active Users", "120+ Developers Onboarded", "60% Manual Work Reduction"]
-    }
-  ],
-  "social": {
-    "linkedin": "https://www.linkedin.com/in/chanda-sinha-979b11256/",
-    "github": "https://github.com/chandasinha22"
-  },
-  "internship": {
-    "seeking": true,
-    "duration": "6 months",
-    "startDate": "Immediately",
-    "preferredLocation": "Remote or On-site",
-    "focusAreas": ["Python Backend Development", "AI Output Evaluation", "Data Analysis", "Full-stack Development"],
-    "availability": "Available for immediate start",
-    "workStyle": "Independent, detail-oriented, comfortable working remotely on research-driven tasks",
-    "goals": "Join a team where I can build reliable backend systems and review AI outputs against clear quality criteria, while growing my skills."
-  },
-  "personality": {
-    "traits": ["detail-oriented", "curious", "independent", "collaborative", "clear communicator"],
-    "interests": ["Backend Development", "AI Evaluation", "Data Analysis", "SaaS Products"],
-    "funFacts": [
-      "Built a platform serving 8,000+ active users",
-      "Trained 100+ students as a Google Cloud Facilitator",
-      "Studying Biotechnology but building software"
-    ],
-    "workingStyle": "I work independently, document clearly, and review outputs against defined quality criteria",
-    "motivation": "Building reliable systems and making complex work easy to understand"
-  },
-  "resume": {
-    "title": "Chanda Sinha - Resume",
-    "description": "Software Developer | Python Backend | AI Output Evaluation",
-    "fileType": "PDF",
-    "lastUpdated": "December 2026",
-    "fileSize": "1 page",
-    "downloadUrl": "/Chanda_resume.pdf"
-  },
-  "chatbot": {
-    "name": "Chanda",
-    "personality": "professional, friendly, clear",
-    "tone": "friendly and conversational",
-    "language": "english",
-    "responseStyle": "short and interactive",
-    "useEmojis": true,
-    "topics": ["projects", "skills", "experience", "internship", "contact", "fun_facts", "achievements"]
-  },
-  "presetQuestions": {
-    "me": ["Who are you?", "Tell me about yourself", "What are your passions?"],
-    "professional": ["What are your skills?", "Can I see your resume?", "What's your experience?", "Why should I hire you?"],
-    "projects": ["What projects are you most proud of?", "Tell me about Playlix"],
-    "contact": ["How can I reach you?", "What's your email?", "Where are you located?"],
-    "fun": ["Tell me something interesting about you", "What motivates you?"]
-  },
-  "meta": {
-    "configVersion": "1.0",
-    "lastUpdated": "2026-12-19",
-    "generatedBy": "Chanda Sinha",
-    "description": "Portfolio configuration for Chanda Sinha"
-  }
+    "personal":  {
+                     "name":  "Chanda Sinha",
+                     "age":  22,
+                     "location":  "Chandigarh, India",
+                     "title":  "Software Developer | Python Backend | AI Output Evaluation",
+                     "email":  "chandasinha2026@gmail.com",
+                     "phone":  "+91 9142605431",
+                     "handle":  "@chandasinha22",
+                     "bio":  "Hey 👋\nI\u0027m Chanda, a software developer with 1 year of hands-on experience building and deploying backend systems using Python, TypeScript, and SQL/NoSQL databases. I built a multi-role platform serving 8,000+ active users, designed a layered backend for my own SaaS project, and created a Python framework to evaluate AI-generated responses on relevance, accuracy, completeness, and instruction-following. I enjoy working independently and remotely on research-driven tasks.",
+                     "avatar":  "/profile.png",
+                     "fallbackAvatar":  "/profile.png"
+                 },
+    "education":  {
+                      "current":  {
+                                      "degree":  "Bachelor of Engineering in Biotechnology",
+                                      "institution":  "University Institute of Engineering and Technology (UIET), Panjab University",
+                                      "duration":  "2022-2026",
+                                      "graduationDate":  "2026"
+                                  },
+                      "achievements":  [
+                                           "Google Cloud Facilitator: trained 100+ students in BigQuery, SQL, and Cloud Analytics",
+                                           "Branch Coordinator, UIET Placement Cell: coordinated placement drives and recruiter communication"
+                                       ]
+                  },
+    "experience":  [
+                       {
+                           "company":  "Asan Innovators",
+                           "position":  "Data Analyst",
+                           "type":  "Internship",
+                           "duration":  "June 2025 - June 2026",
+                           "description":  "Built and deployed AsanDev Nest, a multi-role SaaS-style platform (Admin, Student, Developer dashboards) serving 8,000+ active users. Integrated REST APIs with frontend dashboards, reducing manual workflows by 60%. Supported 120+ onboarded developers through a Developer Dashboard and an Admin Panel. Reviewed, cleaned, and validated data from multiple sources and documented discrepancies in clear written reports.",
+                           "technologies":  [
+                                                "Python",
+                                                "REST APIs",
+                                                "Data Validation",
+                                                "Dashboards",
+                                                "SQL"
+                                            ]
+                       }
+                   ],
+    "skills":  {
+                   "programming":  [
+                                       "Python",
+                                       "TypeScript",
+                                       "JavaScript",
+                                       "SQL"
+                                   ],
+                   "ml_ai":  [
+                                 "Pandas",
+                                 "Scikit-learn",
+                                 "Power BI",
+                                 "AI Response Evaluation",
+                                 "Data Validation",
+                                 "Jupyter"
+                             ],
+                   "web_development":  [
+                                           "Flask",
+                                           "Next.js API Routes",
+                                           "REST APIs",
+                                           "Authentication \u0026 Authorization",
+                                           "Zod"
+                                       ],
+                   "databases":  [
+                                     "PostgreSQL",
+                                     "MySQL",
+                                     "MongoDB",
+                                     "Prisma ORM"
+                                 ],
+                   "devops_cloud":  [
+                                        "Git",
+                                        "Google Cloud (BigQuery)"
+                                    ],
+                   "soft_skills":  [
+                                       "Technical Documentation",
+                                       "Independent Remote Work",
+                                       "Communication",
+                                       "Coordination"
+                                   ]
+               },
+    "projects":  [
+                     {
+                         "title":  "AI Model Performance Evaluation \u0026 Response Analysis",
+                         "category":  "AI Evaluation",
+                         "description":  "Designed a Python framework to assess AI-generated responses on four criteria: relevance, accuracy, completeness, and instruction-following. Applied structured, criteria-based review to compare response quality and document findings.",
+                         "techStack":  [
+                                           "Python",
+                                           "Pandas",
+                                           "Scikit-learn"
+                                       ],
+                         "date":  "2026",
+                         "status":  "Completed",
+                         "featured":  true,
+                         "links":  [
+
+                                   ],
+                         "images":  [
+
+                                    ]
+                     },
+                     {
+                         "title":  "Playlix - Scalable SaaS Learning Platform",
+                         "category":  "Full Stack / SaaS",
+                         "description":  "Turns YouTube playlists into structured, trackable courses with separate data models for shared content and per-user progress. Backend built with Next.js API routes, Prisma, and PostgreSQL using repository and service-layer architecture, with event-driven workflows for video completion, learning streaks, and analytics.",
+                         "techStack":  [
+                                           "Next.js",
+                                           "TypeScript",
+                                           "PostgreSQL",
+                                           "Prisma",
+                                           "Zod"
+                                       ],
+                         "date":  "2026",
+                         "status":  "Ongoing",
+                         "featured":  true,
+                         "achievements":  [
+                                              "Authentication, authorization, input validation, soft deletes, and audit trail"
+                                          ],
+                         "links":  [
+
+                                   ],
+                         "images":  [
+
+                                    ]
+                     },
+                     {
+                         "title":  "AsanDev Nest",
+                         "category":  "Web Platform",
+                         "description":  "Multi-role SaaS-style platform with Admin, Student, and Developer dashboards serving 8,000+ active users. Supported 120+ onboarded developers and reduced manual workflows by 60% through REST API integration.",
+                         "techStack":  [
+                                           "REST APIs",
+                                           "Dashboards",
+                                           "Authentication",
+                                           "SQL"
+                                       ],
+                         "date":  "2025-2026",
+                         "status":  "Completed",
+                         "featured":  true,
+                         "metrics":  [
+                                         "8,000+ Active Users",
+                                         "120+ Developers Onboarded",
+                                         "60% Manual Work Reduction"
+                                     ],
+                         "links":  [
+
+                                   ],
+                         "images":  [
+
+                                    ]
+                     },
+                     {
+                         "title":  "Customer Churn Analysis",
+                         "category":  "Data Analytics",
+                         "description":  "End-to-end customer churn prediction using Python, SQL and Power BI.",
+                         "techStack":  [
+                                           "Python",
+                                           "SQL",
+                                           "Power BI",
+                                           "Jupyter Notebook"
+                                       ],
+                         "date":  "2026",
+                         "status":  "Completed",
+                         "featured":  true,
+                         "links":  [
+                                       {
+                                           "name":  "GitHub",
+                                           "url":  "https://github.com/chandasinha22/Customer-Churn-Analysis"
+                                       }
+                                   ],
+                         "images":  [
+
+                                    ]
+                     },
+                     {
+                         "title":  "Sales Performance Analysis",
+                         "category":  "Data Analytics",
+                         "description":  "Sales analytics dashboard using Python, SQL, and Power BI.",
+                         "techStack":  [
+                                           "Python",
+                                           "SQL",
+                                           "Power BI"
+                                       ],
+                         "date":  "2026",
+                         "status":  "Completed",
+                         "featured":  true,
+                         "links":  [
+                                       {
+                                           "name":  "GitHub",
+                                           "url":  "https://github.com/chandasinha22/Sales_Performance_Analysis"
+                                       }
+                                   ],
+                         "images":  [
+
+                                    ]
+                     },
+                     {
+                         "title":  "Hospital Management System",
+                         "category":  "Java / Database",
+                         "description":  "Java + MySQL CRUD application to manage hospital patient records. Built with JDBC connectivity, supports Add, View, and Delete operations.",
+                         "techStack":  [
+                                           "Java",
+                                           "MySQL",
+                                           "JDBC",
+                                           "CRUD"
+                                       ],
+                         "date":  "2026",
+                         "status":  "Completed",
+                         "featured":  true,
+                         "links":  [
+                                       {
+                                           "name":  "GitHub",
+                                           "url":  "https://github.com/chandasinha22/Hospital-Management-System"
+                                       }
+                                   ],
+                         "images":  [
+
+                                    ]
+                     }
+                 ],
+    "social":  {
+                   "linkedin":  "https://www.linkedin.com/in/chanda-sinha-979b11256/",
+                   "github":  "https://github.com/chandasinha22"
+               },
+    "internship":  {
+                       "seeking":  true,
+                       "duration":  "6 months",
+                       "startDate":  "Immediately",
+                       "preferredLocation":  "Remote or On-site",
+                       "focusAreas":  [
+                                          "Python Backend Development",
+                                          "AI Output Evaluation",
+                                          "Data Analysis",
+                                          "Full-stack Development"
+                                      ],
+                       "availability":  "Available for immediate start",
+                       "workStyle":  "Independent, detail-oriented, comfortable working remotely on research-driven tasks",
+                       "goals":  "Join a team where I can build reliable backend systems and review AI outputs against clear quality criteria, while growing my skills."
+                   },
+    "personality":  {
+                        "traits":  [
+                                       "detail-oriented",
+                                       "curious",
+                                       "independent",
+                                       "collaborative",
+                                       "clear communicator"
+                                   ],
+                        "interests":  [
+                                          "Backend Development",
+                                          "AI Evaluation",
+                                          "Data Analysis",
+                                          "SaaS Products"
+                                      ],
+                        "funFacts":  [
+                                         "Built a platform serving 8,000+ active users",
+                                         "Trained 100+ students as a Google Cloud Facilitator",
+                                         "Studying Biotechnology but building software"
+                                     ],
+                        "workingStyle":  "I work independently, document clearly, and review outputs against defined quality criteria",
+                        "motivation":  "Building reliable systems and making complex work easy to understand"
+                    },
+    "resume":  {
+                   "title":  "Chanda Sinha - Resume",
+                   "description":  "Software Developer | Python Backend | AI Output Evaluation",
+                   "fileType":  "PDF",
+                   "lastUpdated":  "December 2026",
+                   "fileSize":  "1 page",
+                   "downloadUrl":  "/Chanda_resume.pdf"
+               },
+    "chatbot":  {
+                    "name":  "Chanda",
+                    "personality":  "professional, friendly, clear",
+                    "tone":  "friendly and conversational",
+                    "language":  "english",
+                    "responseStyle":  "short and interactive",
+                    "useEmojis":  true,
+                    "topics":  [
+                                   "projects",
+                                   "skills",
+                                   "experience",
+                                   "internship",
+                                   "contact",
+                                   "fun_facts",
+                                   "achievements"
+                               ]
+                },
+    "presetQuestions":  {
+                            "me":  [
+                                       "Who are you?",
+                                       "Tell me about yourself",
+                                       "What are your passions?"
+                                   ],
+                            "professional":  [
+                                                 "What are your skills?",
+                                                 "Can I see your resume?",
+                                                 "What\u0027s your experience?",
+                                                 "Why should I hire you?"
+                                             ],
+                            "projects":  [
+                                             "What projects are you most proud of?",
+                                             "Tell me about Playlix"
+                                         ],
+                            "contact":  [
+                                            "How can I reach you?",
+                                            "What\u0027s your email?",
+                                            "Where are you located?"
+                                        ],
+                            "fun":  [
+                                        "Tell me something interesting about you",
+                                        "What motivates you?"
+                                    ]
+                        },
+    "meta":  {
+                 "configVersion":  "1.0",
+                 "lastUpdated":  "2026-12-19",
+                 "generatedBy":  "Chanda Sinha",
+                 "description":  "Portfolio configuration for Chanda Sinha"
+             }
 }

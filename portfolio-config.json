@@ -8,8 +8,8 @@
     "phone": "+91 9142605431",
     "handle": "@chandasinha22",
     "bio": "Hey 👋\nI'm Chanda, a software developer with 1 year of hands-on experience building and deploying backend systems using Python, TypeScript, and SQL/NoSQL databases. I built a multi-role platform serving 8,000+ active users, designed a layered backend for my own SaaS project, and created a Python framework to evaluate AI-generated responses on relevance, accuracy, completeness, and instruction-following. I enjoy working independently and remotely on research-driven tasks.",
-    "avatar": "/profile.jpeg",
-    "fallbackAvatar": "/profile.jpeg"
+    "avatar": "/profile.png",
+    "fallbackAvatar": "/profile.png"
   },
   "education": {
     "current": {

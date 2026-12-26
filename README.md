@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🚀 Chanda Sinha | AI-Powered Portfolio
 
-## Getting Started
+A portfolio you can talk to.
+Ask my digital twin about my projects, skills, resume or availability and get answers as clean cards, powered by Google Gemini.
 
-First, run the development server:
+Portfolio Preview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+✨ What makes it different
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Normal portfolio	This portfolio
+Visitors scroll through long pages	Visitors ask questions and get answers instantly
+Static text everywhere	Answers appear as cards: projects, skills, resume, contact
+Updating means editing many files	All my data lives in one file: portfolio-config.json
+Breaks when the AI quota ends	Preset answers still work without any API call
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+💬 Features
 
-## Learn More
+Chat interface with quick-question buttons: Me, Projects, Skills, Resume, Contact
+Gemini answers that read my real data through tool calls, so no made-up facts
+Preset replies that save API quota
+Project carousel with detail view, skills badges, resume preview and availability card
+Responsive layout that works on mobile
+Friendly message when the AI quota is reached
 
-To learn more about Next.js, take a look at the following resources:
+🧰 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Area	Tools
+Framework	Next.js, React, TypeScript
+Styling	Tailwind CSS, shadcn/ui, Framer Motion
+AI	Vercel AI SDK, Google Gemini API
+Validation	Zod
+Deployment	Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+🧠 How the chat works
+A visitor types a question or taps a quick button
+Preset questions are answered instantly from my data
+Other questions go to Gemini with a system prompt built from portfolio-config.json
+Gemini calls a tool: getProjects, getSkills, getResume, getContact, getInternship or getPresentation
+The matching card appears in the chat
 
-## Deploy on Vercel
+🆘 Troubleshooting
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Chat gives an error: check that your API key is in .env.local, then restart npm run dev
+Images look broken: check the file names in public/ and the paths in portfolio-config.json
+Build fails: run npx tsc --noEmit to see TypeScript errors
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+📬 Contact
+GitHub: chandasinha22
+Email: chandasinha2026@gmail.com
